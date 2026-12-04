@@ -1,5 +1,7 @@
 # Ism2411 Capstone Project
+
 ## Video presentation
+[![Capstone Video](https://img.youtube.com/vi/lT-b_1yeJFo/0.jpg)](https://www.youtube.com/watch?v=lT-b_1yeJFo)
 
 ## Project Overview
 Shipping and Delivery Analysis
